@@ -1,1 +1,1 @@
-### Schema
+![Database Schema](https://github.com/Omstachu/naples/blob/main/resources/schema/dbschema.png)
