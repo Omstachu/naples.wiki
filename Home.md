@@ -1,4 +1,4 @@
-Welcome to the Naples wiki!
+Welcome to the Naples wiki!<br>
 [API Routes](https://github.com/Omstachu/naples/wiki/API-Routes)<br>
 [Database Schema](https://github.com/Omstachu/naples/wiki/Database-Schema) <br>
 [Feature List](https://github.com/Omstachu/naples/wiki/Feature-List) <br>
